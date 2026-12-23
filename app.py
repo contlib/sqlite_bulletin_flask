@@ -45,6 +45,7 @@ def get_db():
     conn.execute("PRAGMA foreign_keys = ON")
     return conn
 
+@app.route('/')
 @app.route('/index')
 def home():
     return render_template('index.html')
